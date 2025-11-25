@@ -1,2 +1,2 @@
-# Spoti-Analyzer
 Spoti-Analyzer
+Developed a personalized Spotify analytics web application that enables users to gain insights into their music preferences and listening habits. The app provides detailed information about users' top songs and artists while offering personalized music recommendations and playlist generation features. Built with Flask, it leverages the Spotify Web API to fetch music data, employs Pandas for data processing, and integrates Lyrics OVH API for song lyrics. Interactive charts and visualizations are created using Chart.js to enhance user experience. This application offers a comprehensive and engaging way for users to explore their Spotify music data and discover new music tailored to their tastes.
